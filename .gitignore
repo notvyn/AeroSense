@@ -36,3 +36,10 @@ Thumbs.db
 *.elf
 *.hex
 build/
+
+# Microsoft Office Temp Lock Files & Local Manuscript Drafts
+~$*
+Group1_AeroSense_PHY111*.docx
+Group1_AeroSense_PHY111*.pdf
+GUIDELINES FOR FINAL PROJECT.pdf
+

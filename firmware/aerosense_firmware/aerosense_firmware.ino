@@ -40,7 +40,7 @@ const int PIN_MQ7_ADC     = 35; // MQ-7: Carbon Monoxide CO (ADC1_CH7)
 
 const int PIN_LED_RED     = 25; // Red Alert / Alarm LED (Active HIGH)
 const int PIN_LED_GREEN   = 27; // Green Safe / Normal LED (Active HIGH)
-const int PIN_BUZZER      = 27; // Active Buzzer (change to 26 if Buzzer has its own pin separate from Green LED)
+const int PIN_BUZZER      = 26; // Active Buzzer (change to 26 if Buzzer has its own pin separate from Green LED)
 const int PIN_ONBOARD_LED = 2;  // Built-in blue LED on ESP32 Dev Module (diagnostic fallback)
 
 /* Safety Thresholds (Parts Per Million) */
