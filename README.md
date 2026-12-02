@@ -74,8 +74,14 @@ PHY111_FinalProject/
 │   └── src/
 │       └── components/              # Modular UI components (SpeedDial, Modals, StatusGauge)
 ├── aerosense_preview.html           # Standalone offline browser simulation & preview
+├── research/
+│   ├── README.md                    # Research dataset inventory & manuscript correspondence
+│   ├── test-data/                   # Original experimental logs & mobile app trial sheets
+│   └── software-verification/       # Supplementary automated Node.js verification scripts
 └── README.md                        # Documentation & setup guide
 ```
+
+> **Research Documentation & Datasets:** Supplementary experimental records, raw sensor logs (`505` distinct observations), and mobile application trial datasets supporting Chapter IV of the manuscript are available in [research/README.md](research/README.md).
 
 ---
 
